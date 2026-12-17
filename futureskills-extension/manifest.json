@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "FutureSkills Prime Progress Helper",
+  "version": "1.2.0",
+  "description": "Track remaining modules/pathways, jump to the next incomplete item, auto-click View Content, and return to FutureSkills Prime.",
+  "permissions": ["activeTab", "scripting", "storage", "tabs"],
+  "host_permissions": ["https://*.futureskillsprime.in/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "FutureSkills Prime Helper"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.futureskillsprime.in/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Exclude saved local HTML snapshot and downloaded site assets (may contain session/user info)
+FutureSkills Prime.html
+FutureSkills Prime_files/

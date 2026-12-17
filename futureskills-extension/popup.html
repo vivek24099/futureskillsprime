@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FutureSkills Prime Helper</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>FutureSkills Helper</h1>
+      <p id="subtitle" class="subtitle">Scanning page...</p>
+    </header>
+
+    <section id="summary" class="summary hidden">
+      <div class="stat">
+        <span id="completedCount" class="stat-value">0</span>
+        <span class="stat-label">Completed</span>
+      </div>
+      <div class="stat">
+        <span id="remainingCount" class="stat-value accent">0</span>
+        <span class="stat-label">Remaining</span>
+      </div>
+      <div class="stat">
+        <span id="totalCount" class="stat-value">0</span>
+        <span class="stat-label">Total</span>
+      </div>
+    </section>
+
+    <label class="toggle-row">
+      <input type="checkbox" id="autoViewContentToggle" />
+      <span>Auto-click "View Content"</span>
+    </label>
+
+    <label class="toggle-row">
+      <input type="checkbox" id="autoReturnToggle" />
+      <span>Auto-return to FutureSkills tab</span>
+    </label>
+
+    <label class="toggle-row">
+      <input type="checkbox" id="closeContentTabsToggle" />
+      <span>Close content tab after returning</span>
+    </label>
+
+    <label class="toggle-row">
+      <input type="checkbox" id="skipQuizzesToggle" />
+      <span>Skip quizzes &amp; go to next node</span>
+    </label>
+
+    <label class="toggle-row">
+      <input type="checkbox" id="autoNextCompleteToggle" />
+      <span>Auto-next after "Mark as Complete"</span>
+    </label>
+
+    <label class="toggle-row">
+      <input type="checkbox" id="autoNextNodeToggle" />
+      <span>Auto-next Pathway node when done</span>
+    </label>
+
+    <div class="actions">
+      <button id="openNextBtn" class="btn primary" disabled>Open Next Incomplete</button>
+      <button id="highlightBtn" class="btn secondary" disabled>Highlight Remaining</button>
+    </div>
+
+    <section id="modulesList" class="modules"></section>
+    <p id="statusMsg" class="status-msg"></p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
